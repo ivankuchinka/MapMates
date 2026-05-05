@@ -1,0 +1,28 @@
+<svg width="200" height="200" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="72" height="72" rx="18" fill="#1a9478"></rect>
+  <line x1="25.6" y1="38" x2="-12" y2="74" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="29.0" y1="38" x2="4" y2="74" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="32.1" y1="38" x2="18" y2="74" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="36.0" y1="38" x2="36" y2="74" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="39.9" y1="38" x2="54" y2="74" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="43.0" y1="38" x2="68" y2="74" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="46.4" y1="38" x2="84" y2="74" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="19.3" y1="44" x2="52.7" y2="44" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="11.0" y1="52" x2="61.0" y2="52" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="2.6" y1="60" x2="69.4" y2="60" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <line x1="-5.7" y1="68" x2="77.7" y2="68" stroke="white" stroke-width="0.9" stroke-opacity="0.14"></line>
+  <defs>
+    <linearGradient id="gfA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a9478" stop-opacity="1"></stop>
+      <stop offset="100%" stop-color="#1a9478" stop-opacity="0"></stop>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="34" width="72" height="12" fill="url(#gfA)"></rect>
+  <path d="M26 37 Q36 25 46 37" stroke="white" stroke-width="1.5" stroke-opacity="0.2" fill="none" stroke-linecap="round"></path>
+  <path d="M24 18C19.029 18 15 22.029 15 27C15 31.971 24 44 24 44C24 44 33 31.971 33 27C33 22.029 28.971 18 24 18Z" fill="white" fill-opacity="0.55"></path>
+  <circle cx="24" cy="27" r="3.5" fill="#1a9478"></circle>
+  <path d="M48 18C43.029 18 39 22.029 39 27C39 31.971 48 44 48 44C48 44 57 31.971 57 27C57 22.029 52.971 18 48 18Z" fill="white" fill-opacity="0.55"></path>
+  <circle cx="48" cy="27" r="3.5" fill="#1a9478"></circle>
+  <path d="M36 12C29.925 12 25 16.925 25 23C25 29.075 36 47 36 47C36 47 47 29.075 47 23C47 16.925 42.075 12 36 12Z" fill="white"></path>
+  <circle cx="36" cy="23" r="5" fill="#1a9478"></circle>
+</svg>
